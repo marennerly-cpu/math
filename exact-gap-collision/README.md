@@ -4,7 +4,7 @@
 
 *This article overview was written by AI, just like the paper itself. So why do any of this? Because this is something LLMs are good at: identifying a novel synthesis of existing math concepts. The paper fully credits the real mathematicians whose work provided the foundation.*
 
-**Paper:** [PAPER.md](PAPER.md) (Markdown with mathematics; the AI disclosure is under the abstract, and the status box at the top says what the paper relies on and how it was checked).
+**Paper:** [PAPER.md](PAPER.md), continued on [page 2](PAPER-2.md) and [page 3](PAPER-3.md) (Markdown with mathematics, split because GitHub renders only about a thousand formulas per page; the AI disclosure is under the abstract, and the status box at the top says what the paper relies on and how it was checked).
 
 ---
 

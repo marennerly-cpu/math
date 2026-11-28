@@ -4,7 +4,7 @@ Copyright (c) 2026 Max Kennerly
 
 | What | Where | License |
 |---|---|---|
-| The paper | `PAPER.md` | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| The paper | `PAPER.md`, `PAPER-2.md`, `PAPER-3.md` | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | The overview article | `README.md` | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | The four figures | `figures/` | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 
