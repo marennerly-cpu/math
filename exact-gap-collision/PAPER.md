@@ -29,16 +29,19 @@ Assuming hypotheses H1–H6 (Section 3) — five statements found in three unref
 GitHub renders only about a thousand formulas per page, so the paper is split into three pages.
 
 **Page 1 (this page)**
+
 1. Introduction
 2. Networks, circuits and target functions
 3. What we import (hypotheses H1–H6)
 4. Tools from the companion manuscript
 
 **[Page 2](PAPER-2.md)**
+
 5. A characteristic-zero batch lower bound (Route 2)
 6. Descent inside a fixed alphabet
 
 **[Page 3](PAPER-3.md)**
+
 7. Varying tables: the bond-dimension-2 expansion and a local barrier
 8. The main theorem
 9. Scope, limits and open cases
